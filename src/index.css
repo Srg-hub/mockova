@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@import "./styles/mockova.css" layer(components);
+
+/* Tailwind theme mapped to the Mockova tokens. Colors point at CSS variables,
+   so any element with data-theme="forest" flips its subtree automatically. */
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-forest: var(--forest);
+  --color-forest-soft: var(--forest-soft);
+  --color-lime: var(--lime);
+  --color-on-lime: var(--on-lime);
+  --color-ember: var(--ember);
+  --color-on-ember: var(--on-ember);
+  --color-ember-glow: var(--ember-glow);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --color-info: var(--info);
+  --color-focus: var(--focus);
+
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-pill: var(--radius-pill);
+
+  --shadow-card: var(--shadow-card);
+  --shadow-float: var(--shadow-float);
+
+  --ease-fluid: var(--ease-fluid);
+  --ease-spring: var(--ease-spring);
+}
+
+html { scroll-behavior: auto; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
